@@ -1,0 +1,1542 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Merged Tables</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 20px; }
+  h2 { margin-top: 40px; }
+  table { border-collapse: collapse; width: 100%; margin-bottom: 30px; }
+  th, td { border: 1px solid #ccc; padding: 4px 8px; }
+</style>
+</head>
+<body>
+<h1>All Data</h1>
+<h2>Social_Security_Knowledge_Base.xlsx - KB_QA</h2>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Category</th>
+      <th>Question</th>
+      <th>Answer</th>
+      <th>Notes/Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Overview</td>
+      <td>What is Social Security?</td>
+      <td>A federal program providing retirement, disability, and survivors benefits funded by payroll taxes.</td>
+      <td>Administered by SSA; funded via FICA.</td>
+    </tr>
+    <tr>
+      <td>Overview</td>
+      <td>Who administers Social Security?</td>
+      <td>The Social Security Administration (SSA).</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Overview</td>
+      <td>How is Social Security funded?</td>
+      <td>Through payroll taxes collected under FICA.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Retirement</td>
+      <td>How many credits do I need to qualify for retirement benefits?</td>
+      <td>You generally need 40 credits (~10 years of work).</td>
+      <td>One credit equals $1,810 of covered earnings in 2025; max 4 credits/year.</td>
+    </tr>
+    <tr>
+      <td>Retirement</td>
+      <td>When is Full Retirement Age (FRA)?</td>
+      <td>Between 66 and 67 depending on birth year.</td>
+      <td>See FRA table by birth year.</td>
+    </tr>
+    <tr>
+      <td>Retirement</td>
+      <td>What is the earliest age I can claim retirement benefits?</td>
+      <td>Age 62 (with a permanent reduction).</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Retirement</td>
+      <td>Do benefits increase if I delay past FRA?</td>
+      <td>Yes, delayed retirement credits increase benefits up to age 70.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Spousal</td>
+      <td>How much is a spousal benefit?</td>
+      <td>Up to 50% of the worker’s FRA benefit amount.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Spousal</td>
+      <td>What are basic spousal eligibility rules?</td>
+      <td>You must be 62+ (or caring for a child under 16/disabled) and the worker must have filed.</td>
+      <td>Current spouse marriage duration: 1+ year.</td>
+    </tr>
+    <tr>
+      <td>Spousal</td>
+      <td>Can a divorced spouse claim benefits?</td>
+      <td>Yes, if the marriage lasted 10+ years, you're not currently married, and both are 62+.</td>
+      <td>Worker need not file if divorced 2+ years (independently entitled divorced spouse).</td>
+    </tr>
+    <tr>
+      <td>Spousal</td>
+      <td>Any special considerations for women?</td>
+      <td>Social Security can be a key lifetime income source; check spousal/survivor eligibility especially if caregiving reduced earnings.</td>
+      <td>Changing last name after marriage/divorce does not reduce benefits.</td>
+    </tr>
+    <tr>
+      <td>Survivors</td>
+      <td>Who can receive survivors benefits?</td>
+      <td>Eligible spouses, children, and sometimes dependent parents.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Survivors</td>
+      <td>When can widows/widowers claim?</td>
+      <td>As early as 60 (50 if disabled), or any age if caring for a child under 16/disabled.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Disability (SSDI)</td>
+      <td>Who qualifies for SSDI?</td>
+      <td>Workers who meet SSA’s disability definition and have sufficient work credits.</td>
+      <td>Condition must last at least 12 months or result in death.</td>
+    </tr>
+    <tr>
+      <td>Disability (SSDI)</td>
+      <td>Can family members receive benefits on a disabled worker’s record?</td>
+      <td>In some cases, certain dependents may qualify.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>SSI</td>
+      <td>What is SSI?</td>
+      <td>A need-based program for elderly, blind, or disabled people with limited income/resources.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>SSI</td>
+      <td>What are the basic SSI income limits (2024)?</td>
+      <td>$914/month (individual) and $1,371/month (couple) before exclusions.</td>
+      <td>First $20 of most income and first $65 of earned income are excluded; other rules apply.</td>
+    </tr>
+    <tr>
+      <td>SSI</td>
+      <td>What are SSI resource limits?</td>
+      <td>$2,000 (individual) and $3,000 (couple).</td>
+      <td>Primary residence excluded; also excludes one vehicle, personal items, household goods, burial plots.</td>
+    </tr>
+    <tr>
+      <td>WEP</td>
+      <td>What is the Windfall Elimination Provision (WEP)?</td>
+      <td>A rule that may reduce Social Security benefits if you receive a pension from non-covered work.</td>
+      <td>Reduction can be up to 50% of the non-covered/foreign pension; phased out with 30 years of substantial covered earnings.</td>
+    </tr>
+    <tr>
+      <td>Earnings &amp; Taxes (2025)</td>
+      <td>What is the Social Security taxable maximum (2025)?</td>
+      <td>$176,100.</td>
+      <td>Also called the contribution and benefit base.</td>
+    </tr>
+    <tr>
+      <td>Earnings &amp; Taxes (2025)</td>
+      <td>What is the earnings limit if I’m under FRA all year (2025)?</td>
+      <td>$23,400.</td>
+      <td>Benefits are reduced if earnings exceed this limit.</td>
+    </tr>
+    <tr>
+      <td>Earnings &amp; Taxes (2025)</td>
+      <td>What is the earnings limit in the year I reach FRA (2025)?</td>
+      <td>$62,160 (applies only to months before reaching FRA).</td>
+      <td>No earnings limit applies starting the month you reach FRA.</td>
+    </tr>
+    <tr>
+      <td>Earnings &amp; Taxes (2025)</td>
+      <td>How many credits can I earn per year?</td>
+      <td>Up to four credits based on work and self-employment income.</td>
+      <td>In 2025, one credit per $1,810 in covered earnings.</td>
+    </tr>
+    <tr>
+      <td>Earnings &amp; Taxes (2025)</td>
+      <td>Are Social Security benefits taxable?</td>
+      <td>Yes, depending on combined income thresholds.</td>
+      <td>Single/HOH/MFS: &lt; $25k (0%), $25k–$34k (up to 50%), &gt; $34k (up to 85%); MFJ: &lt; $32k (0%), $32k–$44k (up to 50%), &gt; $44k (up to 85%).</td>
+    </tr>
+    <tr>
+      <td>Applying</td>
+      <td>How can I apply for Social Security benefits?</td>
+      <td>Apply online at SSA.gov, by phone at 1-800-772-1213, or at a local SSA office.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Applying</td>
+      <td>What documents are typically needed?</td>
+      <td>Proof of age/identity, citizenship/lawful presence, and work history.</td>
+      <td>For survivors: death certificate and relationship proof; for name changes: marriage certificates or court orders.</td>
+    </tr>
+    <tr>
+      <td>Calculation</td>
+      <td>How are benefits calculated?</td>
+      <td>Based on AIME (average indexed monthly earnings) and the PIA formula, with annual COLAs.</td>
+      <td>Uses your 35 highest-earning years, indexed for wage growth.</td>
+    </tr>
+    <tr>
+      <td>Appeals</td>
+      <td>What if my claim is denied?</td>
+      <td>You can appeal within 60 days of the notice.</td>
+      <td>Levels: Reconsideration → Administrative Law Judge (ALJ) → Appeals Council → Federal Court.</td>
+    </tr>
+    <tr>
+      <td>Resources</td>
+      <td>SSA Customer Service number?</td>
+      <td>1-800-772-1213.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Resources</td>
+      <td>Where can I find official information?</td>
+      <td>Visit SSA.gov.</td>
+      <td>Use the office locator on SSA.gov to find a local office.</td>
+    </tr>
+    <tr>
+      <td>Resources</td>
+      <td>Where can I find info tailored for women?</td>
+      <td>Search 'What Every Woman Should Know' on SSA.gov.</td>
+      <td>NaN</td>
+    </tr>
+  </tbody>
+</table>
+<h2>Social_Security_Knowledge_Base.xlsx - FRA_Table</h2>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Birth Year</th>
+      <th>Full Retirement Age (FRA)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1943-1954</td>
+      <td>66 years</td>
+    </tr>
+    <tr>
+      <td>1955</td>
+      <td>66 years and 2 months</td>
+    </tr>
+    <tr>
+      <td>1956</td>
+      <td>66 years and 4 months</td>
+    </tr>
+    <tr>
+      <td>1957</td>
+      <td>66 years and 6 months</td>
+    </tr>
+    <tr>
+      <td>1958</td>
+      <td>66 years and 8 months</td>
+    </tr>
+    <tr>
+      <td>1959</td>
+      <td>66 years and 10 months</td>
+    </tr>
+    <tr>
+      <td>1960 and later</td>
+      <td>67 years</td>
+    </tr>
+  </tbody>
+</table>
+<h2>Social_Security_Knowledge_Base.xlsx - Overview</h2>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Section</th>
+      <th>Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Overview</td>
+      <td>Social Security provides retirement, disability, and survivors benefits; funded by FICA and administered by SSA.</td>
+    </tr>
+    <tr>
+      <td>Applying</td>
+      <td>Apply online at SSA.gov, by phone (1-800-772-1213), or at a local office; bring ID, age, and work history documents.</td>
+    </tr>
+    <tr>
+      <td>Appeals</td>
+      <td>Appeal within 60 days if denied: Reconsideration → ALJ → Appeals Council → Federal Court.</td>
+    </tr>
+  </tbody>
+</table>
+<h2>Social_Security_Knowledge_Base.xlsx - Earnings_Tax</h2>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Item</th>
+      <th>Value</th>
+      <th>Notes</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Taxable Maximum (2025)</td>
+      <td>$176,100</td>
+      <td>Adjusted annually</td>
+    </tr>
+    <tr>
+      <td>Under-FRA Earnings Limit (2025)</td>
+      <td>$23,400</td>
+      <td>Benefits reduced above this limit</td>
+    </tr>
+    <tr>
+      <td>Earnings Limit in FRA Year (2025)</td>
+      <td>$62,160 (months before FRA)</td>
+      <td>No limit starting the month you reach FRA</td>
+    </tr>
+    <tr>
+      <td>Credits per Year</td>
+      <td>Up to 4</td>
+      <td>Based on covered earnings</td>
+    </tr>
+    <tr>
+      <td>Credit Amount (2025)</td>
+      <td>$1,810 per credit</td>
+      <td>2025 figure</td>
+    </tr>
+    <tr>
+      <td>Benefit Taxation Thresholds (Single/HOH/MFS)</td>
+      <td>&lt;$25k (0%), $25k–$34k (up to 50%), &gt;$34k (up to 85%)</td>
+      <td>Based on combined income</td>
+    </tr>
+    <tr>
+      <td>Benefit Taxation Thresholds (MFJ)</td>
+      <td>&lt;$32k (0%), $32k–$44k (up to 50%), &gt;$44k (up to 85%)</td>
+      <td>Based on combined income</td>
+    </tr>
+  </tbody>
+</table>
+<h2>Social_Security_Knowledge_Base.xlsx - SSI</h2>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Item</th>
+      <th>Value</th>
+      <th>Notes</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>SSI Income Limit (Individual, 2024)</td>
+      <td>$914/month</td>
+      <td>Exclusions: first $20 of most income, first $65 of earned income</td>
+    </tr>
+    <tr>
+      <td>SSI Income Limit (Couple, 2024)</td>
+      <td>$1,371/month</td>
+      <td>Rules vary; check SSA for updates</td>
+    </tr>
+    <tr>
+      <td>SSI Resource Limit (Individual)</td>
+      <td>$2,000</td>
+      <td>Primary residence excluded</td>
+    </tr>
+    <tr>
+      <td>SSI Resource Limit (Couple)</td>
+      <td>$3,000</td>
+      <td>Includes cash, bank, stocks; see SSA exclusions</td>
+    </tr>
+  </tbody>
+</table>
+<h2>Comprehensive_Medicaid_Knowledge_Base.xlsx - Overview</h2>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Section</th>
+      <th>Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Overview of Medicaid</td>
+      <td>Medicaid is a joint state-federal program for low-income individuals, families, children, pregnant women, seniors, and people with disabilities.</td>
+    </tr>
+    <tr>
+      <td>FPL Overview</td>
+      <td>FPL is used to determine eligibility; thresholds vary by state and group (adults, children, pregnant). See healthcare.gov FPL page for latest baseline.</td>
+    </tr>
+    <tr>
+      <td>Best Use</td>
+      <td>For AI: Use the CSV for retrieval; for human editing, use the 'State Directory' sheet in this workbook.</td>
+    </tr>
+  </tbody>
+</table>
+<h2>Comprehensive_Medicaid_Knowledge_Base.xlsx - FPL_Reference</h2>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Resource</th>
+      <th>URL</th>
+      <th>Notes</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Federal Poverty Level (FPL) – glossary</td>
+      <td>https://www.healthcare.gov/glossary/federal-poverty-level-fpl/</td>
+      <td>Always verify the latest FPL each year; many states update thresholds annually or more often.</td>
+    </tr>
+  </tbody>
+</table>
+<h2>Comprehensive_Medicaid_Knowledge_Base.xlsx - State_Directory</h2>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>State/Territory</th>
+      <th>Program Name</th>
+      <th>Contact Information</th>
+      <th>Eligibility (FPL/Rules)</th>
+      <th>Notes</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Alabama</td>
+      <td>Alabama Medicaid</td>
+      <td>General Questions: 334-242-5000</td>
+      <td>Income thresholds determined by the state for various groups.</td>
+      <td>Eligibility depends on state-specific rules.</td>
+    </tr>
+    <tr>
+      <td>Alaska</td>
+      <td>Alaska Medicaid</td>
+      <td>Coverage/Billing: 800-780-9972; Eligibility: 800-478-7778; TDD: Relay Alaska 711</td>
+      <td>MAGI-based eligibility.</td>
+      <td>Contact Alaska’s Medicaid office for tailored information.</td>
+    </tr>
+    <tr>
+      <td>Arizona</td>
+      <td>Arizona Health Care Cost Containment System (AHCCCS)</td>
+      <td>Maricopa: 602-417-4000; Outside Maricopa: 800-654-8713; Out-of-State: 800-523-0231</td>
+      <td>Children 0–1: 147% FPL; Children 1–5: 141% FPL; Pregnant: 156% FPL; Other Adults: 133% FPL</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Arkansas</td>
+      <td>Arkansas Medicaid</td>
+      <td>Coverage/Bills/Denials: 800-482-5431; Cards &amp; Eligibility: 800-482-8988 or 501-682-8233</td>
+      <td>State-determined income levels.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>California</td>
+      <td>Medi-Cal</td>
+      <td>Helpline: 800-541-5555; 916-636-1980</td>
+      <td>Expanded eligibility through ACA for certain income levels.</td>
+      <td>Contact Medi-Cal for specific thresholds.</td>
+    </tr>
+    <tr>
+      <td>Colorado</td>
+      <td>Health First Colorado</td>
+      <td>Member Contact Center: 800-221-3943</td>
+      <td>Income-based; expanded Medicaid coverage.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Connecticut</td>
+      <td>HUSKY Health (Connecticut Medicaid)</td>
+      <td>HUSKY A/B/D: 855-805-4325; HUSKY C &amp; Medicare Savings: 855-626-6632</td>
+      <td>FPL thresholds set by Connecticut’s program.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Delaware</td>
+      <td>Delaware Medicaid</td>
+      <td>Customer Relations: 866-843-7212; Health Benefits Manager: 800-996-9969; TTY: 855-889-4325</td>
+      <td>State-defined income levels.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>District of Columbia</td>
+      <td>DC Medicaid</td>
+      <td>Customer Service: 855-532-5465; Renewal Status: 202-727-5355</td>
+      <td>Medicaid expansion with higher income thresholds.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Florida</td>
+      <td>Florida Medicaid</td>
+      <td>General Inquiries: 888-419-3456</td>
+      <td>State-controlled guidelines with some ACA expansion.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Georgia</td>
+      <td>Georgia Medicaid</td>
+      <td>Member Services: 866-211-0950</td>
+      <td>Includes children, pregnant women, and certain adults.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Hawaii</td>
+      <td>Hawaii Med-QUEST</td>
+      <td>Customer Service: 808-524-3370 or 800-316-8005; TTY: 711</td>
+      <td>Medicaid expansion includes MAGI-based eligibility.</td>
+      <td>Covers low-income adults, children, pregnant women, elderly.</td>
+    </tr>
+    <tr>
+      <td>Idaho</td>
+      <td>Idaho Medicaid</td>
+      <td>General Inquiries: 877-456-1233</td>
+      <td>State-set income thresholds for low-income groups.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Illinois</td>
+      <td>Illinois Medicaid</td>
+      <td>Customer Service: 800-843-6154; TTY: 866-324-5553</td>
+      <td>Expanded Medicaid includes income-based thresholds.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Indiana</td>
+      <td>Indiana Medicaid</td>
+      <td>General Inquiries: 800-403-0864</td>
+      <td>Includes the Healthy Indiana Plan for certain adult populations.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Iowa</td>
+      <td>Iowa Medicaid</td>
+      <td>General Helpline: 800-338-8366; Des Moines: 515-256-4606</td>
+      <td>MAGI-based for children, pregnant women, and adults.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Kansas</td>
+      <td>KanCare</td>
+      <td>General Inquiries: 800-792-4884</td>
+      <td>Kansas-specific eligibility for low-income residents.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Kentucky</td>
+      <td>Kentucky Medicaid (Kynect)</td>
+      <td>General Helpline: 855-306-8959</td>
+      <td>Covers children, pregnant women, and adults up to 138% FPL.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Louisiana</td>
+      <td>Healthy Louisiana</td>
+      <td>Member Services: 888-342-6207; TTY: 855-526-3346</td>
+      <td>Includes ACA Medicaid expansion for adults.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Maine</td>
+      <td>MaineCare</td>
+      <td>General Helpline: 855-797-4357</td>
+      <td>Medicaid expansion covers low-income adults.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Maryland</td>
+      <td>Maryland Medicaid</td>
+      <td>Maryland Health Connection: 855-642-8572; Deaf/HoH: 877-623-7773</td>
+      <td>Expanded Medicaid with FPL-based thresholds.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Massachusetts</td>
+      <td>MassHealth</td>
+      <td>General Helpline: 800-841-2900; TTY: 711</td>
+      <td>Broad eligibility for children, adults, families.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Michigan</td>
+      <td>Michigan Medicaid</td>
+      <td>Member Services: 833-599-6444; TTY: 866-501-5656</td>
+      <td>Includes the Healthy Michigan Plan for adults.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Minnesota</td>
+      <td>MinnesotaCare</td>
+      <td>Member Services: 800-657-3672</td>
+      <td>Covers a wide range of low-income individuals and families.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Mississippi</td>
+      <td>Mississippi Medicaid</td>
+      <td>General Inquiries: 800-421-2408</td>
+      <td>Income-based thresholds for low-income groups.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Missouri</td>
+      <td>Missouri Medicaid</td>
+      <td>General Helpline: 573-751-3425</td>
+      <td>Expanded coverage for adults and families.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Montana</td>
+      <td>Montana Medicaid</td>
+      <td>Member Services: 800-362-8312</td>
+      <td>Medicaid expansion includes coverage for adults.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Nebraska</td>
+      <td>Nebraska Medicaid</td>
+      <td>Member Services: 855-632-7633</td>
+      <td>Expanded Medicaid covers low-income adults.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Nevada</td>
+      <td>Nevada Medicaid</td>
+      <td>Member Services: 877-638-3472</td>
+      <td>Income-based Medicaid coverage.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>New Hampshire</td>
+      <td>New Hampshire Medicaid</td>
+      <td>Helpline: 844-275-3447; TDD: 800-735-2964</td>
+      <td>Includes expanded coverage under ACA.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>New Jersey</td>
+      <td>New Jersey Medicaid</td>
+      <td>Helpline: 800-701-0710</td>
+      <td>Covers adults, children, families based on FPL.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>New Mexico</td>
+      <td>New Mexico Medicaid</td>
+      <td>General Helpline: 800-283-4465</td>
+      <td>State-specific income thresholds.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>New York</td>
+      <td>New York Medicaid</td>
+      <td>Helpline: 855-355-5777</td>
+      <td>Expanded coverage for low-income residents.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>North Carolina</td>
+      <td>North Carolina Medicaid</td>
+      <td>General Helpline: 888-245-0179</td>
+      <td>Income thresholds set by the state.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>North Dakota</td>
+      <td>North Dakota Medicaid</td>
+      <td>General Helpline: 800-755-2604</td>
+      <td>Children, families, pregnant women, certain adults under state thresholds.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Northern Mariana Islands</td>
+      <td>Medicaid Northern Mariana Islands</td>
+      <td>Medicaid Office: 670-664-4880</td>
+      <td>Determined by local Medicaid office.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Ohio</td>
+      <td>Ohio Medicaid</td>
+      <td>General Helpline: 800-324-8680</td>
+      <td>Expansion includes adults up to 138% FPL.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Oklahoma</td>
+      <td>Oklahoma Medicaid</td>
+      <td>General Helpline: 800-987-7767</td>
+      <td>Covers children, adults, pregnant women under state thresholds.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Oregon</td>
+      <td>Oregon Health Plan (OHP)</td>
+      <td>Member Services: 800-699-9075</td>
+      <td>Expanded Medicaid for adults and families.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Pennsylvania</td>
+      <td>Pennsylvania Medicaid</td>
+      <td>Helpline: 800-692-7462; TTY: 800-451-5886</td>
+      <td>Covers children, families, low-income adults.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Puerto Rico</td>
+      <td>Puerto Rico Medicaid</td>
+      <td>Member Services: 787-641-4224; TTY/TDD: 787-625-6955</td>
+      <td>Income-based thresholds determined locally.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Rhode Island</td>
+      <td>Rhode Island Medicaid</td>
+      <td>HealthSource RI: 855-840-4774</td>
+      <td>Expansion includes adults up to 138% FPL.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>South Carolina</td>
+      <td>South Carolina Medicaid</td>
+      <td>General Helpline: 888-549-0820</td>
+      <td>Income-based thresholds defined by South Carolina.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>South Dakota</td>
+      <td>South Dakota Medicaid</td>
+      <td>General Helpline: 800-597-1603</td>
+      <td>Coverage includes children, families, adults.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Tennessee</td>
+      <td>TennCare</td>
+      <td>General Helpline: 855-259-0701</td>
+      <td>State-specific Medicaid programs for families and adults.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Texas</td>
+      <td>Texas Medicaid</td>
+      <td>Member Helpline: 800-335-8957</td>
+      <td>Covers children, pregnant women, adults under state guidelines.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Utah</td>
+      <td>Utah Medicaid</td>
+      <td>General Helpline: 866-435-7414</td>
+      <td>Expanded coverage for low-income adults and families.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>U.S. Virgin Islands</td>
+      <td>Medicaid Virgin Islands</td>
+      <td>St. Thomas: 340-774-0930 ext. 4104; St. Croix: 340-772-7100</td>
+      <td>Determined locally.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Vermont</td>
+      <td>Vermont Medicaid</td>
+      <td>Member Helpline: 855-899-9600; TTY/TDD: 888-834-7898</td>
+      <td>Medicaid expansion for low-income adults and families.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Virginia</td>
+      <td>Virginia Medicaid</td>
+      <td>General Helpline: 833-522-5582</td>
+      <td>Covers children, adults, families up to 138% FPL.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Washington</td>
+      <td>Washington Apple Health (Medicaid)</td>
+      <td>Member Helpline: 800-562-3022</td>
+      <td>Expanded Medicaid for adults and families.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>West Virginia</td>
+      <td>West Virginia Medicaid</td>
+      <td>Member Helpline: 877-716-1212</td>
+      <td>State-set thresholds for Medicaid programs.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Wisconsin</td>
+      <td>BadgerCare Plus</td>
+      <td>Member Helpline: 800-362-3002</td>
+      <td>Medicaid covers children, families, low-income adults.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Wyoming</td>
+      <td>Wyoming Medicaid</td>
+      <td>General Helpline: 855-294-2127</td>
+      <td>Covers low-income families, children, adults under state thresholds.</td>
+      <td>NaN</td>
+    </tr>
+  </tbody>
+</table>
+<h2>Medicare_AI_Quick_Knowledge_Base.csv</h2>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Category</th>
+      <th>Question</th>
+      <th>Answer</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>General</td>
+      <td>What is Medicare?</td>
+      <td>Federal health insurance for 65+, certain disabilities, and ESRD.</td>
+    </tr>
+    <tr>
+      <td>General</td>
+      <td>Who is eligible?</td>
+      <td>Age 65+, disability, ESRD, and must be a U.S. citizen or permanent resident.</td>
+    </tr>
+    <tr>
+      <td>General</td>
+      <td>Parts of Medicare?</td>
+      <td>A = Hospital, B = Medical, C = Advantage, D = Drugs.</td>
+    </tr>
+    <tr>
+      <td>Enrollment</td>
+      <td>Initial Enrollment Period (IEP)</td>
+      <td>3 months before → 3 months after 65th birthday.</td>
+    </tr>
+    <tr>
+      <td>Enrollment</td>
+      <td>General Enrollment (GEP)</td>
+      <td>Jan 1–Mar 31 each year.</td>
+    </tr>
+    <tr>
+      <td>Enrollment</td>
+      <td>Special Enrollment (SEP)</td>
+      <td>Triggered by events like losing job-based insurance.</td>
+    </tr>
+    <tr>
+      <td>Enrollment</td>
+      <td>Late Penalties</td>
+      <td>Part B = +10% per 12 months late; Part D = +1% per month without drug coverage (63+ days gap).</td>
+    </tr>
+    <tr>
+      <td>Plans</td>
+      <td>Original Medicare</td>
+      <td>Parts A &amp; B; nationwide access; no extras.</td>
+    </tr>
+    <tr>
+      <td>Plans</td>
+      <td>Medicare Advantage (Part C)</td>
+      <td>Private plans; may include dental, vision, hearing, drugs.</td>
+    </tr>
+    <tr>
+      <td>Plans</td>
+      <td>Medigap</td>
+      <td>Helps cover deductibles, coinsurance, copays.</td>
+    </tr>
+    <tr>
+      <td>Prescription Drugs</td>
+      <td>Part D</td>
+      <td>Private plans with varying formularies and costs.</td>
+    </tr>
+    <tr>
+      <td>Costs</td>
+      <td>Part A deductible (2025)</td>
+      <td>$1,676</td>
+    </tr>
+    <tr>
+      <td>Costs</td>
+      <td>Part B deductible (2025)</td>
+      <td>$257</td>
+    </tr>
+    <tr>
+      <td>Costs</td>
+      <td>Part B premium (2025)</td>
+      <td>~$185/month (more for higher incomes)</td>
+    </tr>
+    <tr>
+      <td>Costs</td>
+      <td>Part A premium (2025)</td>
+      <td>$0 (40 quarters), $278 (30–39), $505 (&lt;30)</td>
+    </tr>
+    <tr>
+      <td>Coordination</td>
+      <td>65+ &amp; 20+ employees</td>
+      <td>Employer pays first.</td>
+    </tr>
+    <tr>
+      <td>Coordination</td>
+      <td>65+ &amp; &lt;20 employees</td>
+      <td>Medicare pays first.</td>
+    </tr>
+    <tr>
+      <td>Coordination</td>
+      <td>ESRD</td>
+      <td>Employer pays first for 30 months.</td>
+    </tr>
+    <tr>
+      <td>Support Numbers</td>
+      <td>Medicare helpline</td>
+      <td>1-800-MEDICARE</td>
+    </tr>
+    <tr>
+      <td>Support Numbers</td>
+      <td>SSA</td>
+      <td>1-800-772-1213</td>
+    </tr>
+    <tr>
+      <td>Support Numbers</td>
+      <td>UnitedHealthcare</td>
+      <td>1-844-812-5967</td>
+    </tr>
+    <tr>
+      <td>Support Numbers</td>
+      <td>Humana</td>
+      <td>1-800-758-5002</td>
+    </tr>
+    <tr>
+      <td>Support Numbers</td>
+      <td>Aetna</td>
+      <td>1-800-282-5366</td>
+    </tr>
+    <tr>
+      <td>Support Numbers</td>
+      <td>Cigna</td>
+      <td>1-844-949-3612</td>
+    </tr>
+    <tr>
+      <td>Resources</td>
+      <td>Forms</td>
+      <td>Part A/B apps, L564, IRMAA Appeal, Medicare Savings Program.</td>
+    </tr>
+    <tr>
+      <td>Resources</td>
+      <td>Help</td>
+      <td>Medicare.gov, SHIP counseling, SSA.gov.</td>
+    </tr>
+    <tr>
+      <td>Resources</td>
+      <td>Fraud</td>
+      <td>Protect info; SOA required for plan-specific talks.</td>
+    </tr>
+    <tr>
+      <td>FAQs</td>
+      <td>Can I switch plans?</td>
+      <td>Yes, during AEP (Oct 15–Dec 7) or MA OEP (Jan 1–Mar 31).</td>
+    </tr>
+    <tr>
+      <td>FAQs</td>
+      <td>Preventive services?</td>
+      <td>Screenings, vaccines, wellness visits = $0 with Medicare provider.</td>
+    </tr>
+    <tr>
+      <td>FAQs</td>
+      <td>Other insurance?</td>
+      <td>Medicare coordinates with employer, Medicaid, VA, TRICARE.</td>
+    </tr>
+  </tbody>
+</table>
+<h2>Social_Security_Knowledge_Base.csv</h2>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Category</th>
+      <th>Question</th>
+      <th>Answer</th>
+      <th>Notes/Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Overview</td>
+      <td>What is Social Security?</td>
+      <td>A federal program providing retirement, disability, and survivors benefits funded by payroll taxes.</td>
+      <td>Administered by SSA; funded via FICA.</td>
+    </tr>
+    <tr>
+      <td>Overview</td>
+      <td>Who administers Social Security?</td>
+      <td>The Social Security Administration (SSA).</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Overview</td>
+      <td>How is Social Security funded?</td>
+      <td>Through payroll taxes collected under FICA.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Retirement</td>
+      <td>How many credits do I need to qualify for retirement benefits?</td>
+      <td>You generally need 40 credits (~10 years of work).</td>
+      <td>One credit equals $1,810 of covered earnings in 2025; max 4 credits/year.</td>
+    </tr>
+    <tr>
+      <td>Retirement</td>
+      <td>When is Full Retirement Age (FRA)?</td>
+      <td>Between 66 and 67 depending on birth year.</td>
+      <td>See FRA table by birth year.</td>
+    </tr>
+    <tr>
+      <td>Retirement</td>
+      <td>What is the earliest age I can claim retirement benefits?</td>
+      <td>Age 62 (with a permanent reduction).</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Retirement</td>
+      <td>Do benefits increase if I delay past FRA?</td>
+      <td>Yes, delayed retirement credits increase benefits up to age 70.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Spousal</td>
+      <td>How much is a spousal benefit?</td>
+      <td>Up to 50% of the worker’s FRA benefit amount.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Spousal</td>
+      <td>What are basic spousal eligibility rules?</td>
+      <td>You must be 62+ (or caring for a child under 16/disabled) and the worker must have filed.</td>
+      <td>Current spouse marriage duration: 1+ year.</td>
+    </tr>
+    <tr>
+      <td>Spousal</td>
+      <td>Can a divorced spouse claim benefits?</td>
+      <td>Yes, if the marriage lasted 10+ years, you're not currently married, and both are 62+.</td>
+      <td>Worker need not file if divorced 2+ years (independently entitled divorced spouse).</td>
+    </tr>
+    <tr>
+      <td>Spousal</td>
+      <td>Any special considerations for women?</td>
+      <td>Social Security can be a key lifetime income source; check spousal/survivor eligibility especially if caregiving reduced earnings.</td>
+      <td>Changing last name after marriage/divorce does not reduce benefits.</td>
+    </tr>
+    <tr>
+      <td>Survivors</td>
+      <td>Who can receive survivors benefits?</td>
+      <td>Eligible spouses, children, and sometimes dependent parents.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Survivors</td>
+      <td>When can widows/widowers claim?</td>
+      <td>As early as 60 (50 if disabled), or any age if caring for a child under 16/disabled.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Disability (SSDI)</td>
+      <td>Who qualifies for SSDI?</td>
+      <td>Workers who meet SSA’s disability definition and have sufficient work credits.</td>
+      <td>Condition must last at least 12 months or result in death.</td>
+    </tr>
+    <tr>
+      <td>Disability (SSDI)</td>
+      <td>Can family members receive benefits on a disabled worker’s record?</td>
+      <td>In some cases, certain dependents may qualify.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>SSI</td>
+      <td>What is SSI?</td>
+      <td>A need-based program for elderly, blind, or disabled people with limited income/resources.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>SSI</td>
+      <td>What are the basic SSI income limits (2024)?</td>
+      <td>$914/month (individual) and $1,371/month (couple) before exclusions.</td>
+      <td>First $20 of most income and first $65 of earned income are excluded; other rules apply.</td>
+    </tr>
+    <tr>
+      <td>SSI</td>
+      <td>What are SSI resource limits?</td>
+      <td>$2,000 (individual) and $3,000 (couple).</td>
+      <td>Primary residence excluded; also excludes one vehicle, personal items, household goods, burial plots.</td>
+    </tr>
+    <tr>
+      <td>WEP</td>
+      <td>What is the Windfall Elimination Provision (WEP)?</td>
+      <td>A rule that may reduce Social Security benefits if you receive a pension from non-covered work.</td>
+      <td>Reduction can be up to 50% of the non-covered/foreign pension; phased out with 30 years of substantial covered earnings.</td>
+    </tr>
+    <tr>
+      <td>Earnings &amp; Taxes (2025)</td>
+      <td>What is the Social Security taxable maximum (2025)?</td>
+      <td>$176,100.</td>
+      <td>Also called the contribution and benefit base.</td>
+    </tr>
+    <tr>
+      <td>Earnings &amp; Taxes (2025)</td>
+      <td>What is the earnings limit if I’m under FRA all year (2025)?</td>
+      <td>$23,400.</td>
+      <td>Benefits are reduced if earnings exceed this limit.</td>
+    </tr>
+    <tr>
+      <td>Earnings &amp; Taxes (2025)</td>
+      <td>What is the earnings limit in the year I reach FRA (2025)?</td>
+      <td>$62,160 (applies only to months before reaching FRA).</td>
+      <td>No earnings limit applies starting the month you reach FRA.</td>
+    </tr>
+    <tr>
+      <td>Earnings &amp; Taxes (2025)</td>
+      <td>How many credits can I earn per year?</td>
+      <td>Up to four credits based on work and self-employment income.</td>
+      <td>In 2025, one credit per $1,810 in covered earnings.</td>
+    </tr>
+    <tr>
+      <td>Earnings &amp; Taxes (2025)</td>
+      <td>Are Social Security benefits taxable?</td>
+      <td>Yes, depending on combined income thresholds.</td>
+      <td>Single/HOH/MFS: &lt; $25k (0%), $25k–$34k (up to 50%), &gt; $34k (up to 85%); MFJ: &lt; $32k (0%), $32k–$44k (up to 50%), &gt; $44k (up to 85%).</td>
+    </tr>
+    <tr>
+      <td>Applying</td>
+      <td>How can I apply for Social Security benefits?</td>
+      <td>Apply online at SSA.gov, by phone at 1-800-772-1213, or at a local SSA office.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Applying</td>
+      <td>What documents are typically needed?</td>
+      <td>Proof of age/identity, citizenship/lawful presence, and work history.</td>
+      <td>For survivors: death certificate and relationship proof; for name changes: marriage certificates or court orders.</td>
+    </tr>
+    <tr>
+      <td>Calculation</td>
+      <td>How are benefits calculated?</td>
+      <td>Based on AIME (average indexed monthly earnings) and the PIA formula, with annual COLAs.</td>
+      <td>Uses your 35 highest-earning years, indexed for wage growth.</td>
+    </tr>
+    <tr>
+      <td>Appeals</td>
+      <td>What if my claim is denied?</td>
+      <td>You can appeal within 60 days of the notice.</td>
+      <td>Levels: Reconsideration → Administrative Law Judge (ALJ) → Appeals Council → Federal Court.</td>
+    </tr>
+    <tr>
+      <td>Resources</td>
+      <td>SSA Customer Service number?</td>
+      <td>1-800-772-1213.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Resources</td>
+      <td>Where can I find official information?</td>
+      <td>Visit SSA.gov.</td>
+      <td>Use the office locator on SSA.gov to find a local office.</td>
+    </tr>
+    <tr>
+      <td>Resources</td>
+      <td>Where can I find info tailored for women?</td>
+      <td>Search 'What Every Woman Should Know' on SSA.gov.</td>
+      <td>NaN</td>
+    </tr>
+  </tbody>
+</table>
+<h2>Comprehensive_Medicaid_Knowledge_Base.csv</h2>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>State/Territory</th>
+      <th>Program Name</th>
+      <th>Contact Information</th>
+      <th>Eligibility (FPL/Rules)</th>
+      <th>Notes</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Alabama</td>
+      <td>Alabama Medicaid</td>
+      <td>General Questions: 334-242-5000</td>
+      <td>Income thresholds determined by the state for various groups.</td>
+      <td>Eligibility depends on state-specific rules.</td>
+    </tr>
+    <tr>
+      <td>Alaska</td>
+      <td>Alaska Medicaid</td>
+      <td>Coverage/Billing: 800-780-9972; Eligibility: 800-478-7778; TDD: Relay Alaska 711</td>
+      <td>MAGI-based eligibility.</td>
+      <td>Contact Alaska’s Medicaid office for tailored information.</td>
+    </tr>
+    <tr>
+      <td>Arizona</td>
+      <td>Arizona Health Care Cost Containment System (AHCCCS)</td>
+      <td>Maricopa: 602-417-4000; Outside Maricopa: 800-654-8713; Out-of-State: 800-523-0231</td>
+      <td>Children 0–1: 147% FPL; Children 1–5: 141% FPL; Pregnant: 156% FPL; Other Adults: 133% FPL</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Arkansas</td>
+      <td>Arkansas Medicaid</td>
+      <td>Coverage/Bills/Denials: 800-482-5431; Cards &amp; Eligibility: 800-482-8988 or 501-682-8233</td>
+      <td>State-determined income levels.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>California</td>
+      <td>Medi-Cal</td>
+      <td>Helpline: 800-541-5555; 916-636-1980</td>
+      <td>Expanded eligibility through ACA for certain income levels.</td>
+      <td>Contact Medi-Cal for specific thresholds.</td>
+    </tr>
+    <tr>
+      <td>Colorado</td>
+      <td>Health First Colorado</td>
+      <td>Member Contact Center: 800-221-3943</td>
+      <td>Income-based; expanded Medicaid coverage.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Connecticut</td>
+      <td>HUSKY Health (Connecticut Medicaid)</td>
+      <td>HUSKY A/B/D: 855-805-4325; HUSKY C &amp; Medicare Savings: 855-626-6632</td>
+      <td>FPL thresholds set by Connecticut’s program.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Delaware</td>
+      <td>Delaware Medicaid</td>
+      <td>Customer Relations: 866-843-7212; Health Benefits Manager: 800-996-9969; TTY: 855-889-4325</td>
+      <td>State-defined income levels.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>District of Columbia</td>
+      <td>DC Medicaid</td>
+      <td>Customer Service: 855-532-5465; Renewal Status: 202-727-5355</td>
+      <td>Medicaid expansion with higher income thresholds.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Florida</td>
+      <td>Florida Medicaid</td>
+      <td>General Inquiries: 888-419-3456</td>
+      <td>State-controlled guidelines with some ACA expansion.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Georgia</td>
+      <td>Georgia Medicaid</td>
+      <td>Member Services: 866-211-0950</td>
+      <td>Includes children, pregnant women, and certain adults.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Hawaii</td>
+      <td>Hawaii Med-QUEST</td>
+      <td>Customer Service: 808-524-3370 or 800-316-8005; TTY: 711</td>
+      <td>Medicaid expansion includes MAGI-based eligibility.</td>
+      <td>Covers low-income adults, children, pregnant women, elderly.</td>
+    </tr>
+    <tr>
+      <td>Idaho</td>
+      <td>Idaho Medicaid</td>
+      <td>General Inquiries: 877-456-1233</td>
+      <td>State-set income thresholds for low-income groups.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Illinois</td>
+      <td>Illinois Medicaid</td>
+      <td>Customer Service: 800-843-6154; TTY: 866-324-5553</td>
+      <td>Expanded Medicaid includes income-based thresholds.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Indiana</td>
+      <td>Indiana Medicaid</td>
+      <td>General Inquiries: 800-403-0864</td>
+      <td>Includes the Healthy Indiana Plan for certain adult populations.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Iowa</td>
+      <td>Iowa Medicaid</td>
+      <td>General Helpline: 800-338-8366; Des Moines: 515-256-4606</td>
+      <td>MAGI-based for children, pregnant women, and adults.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Kansas</td>
+      <td>KanCare</td>
+      <td>General Inquiries: 800-792-4884</td>
+      <td>Kansas-specific eligibility for low-income residents.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Kentucky</td>
+      <td>Kentucky Medicaid (Kynect)</td>
+      <td>General Helpline: 855-306-8959</td>
+      <td>Covers children, pregnant women, and adults up to 138% FPL.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Louisiana</td>
+      <td>Healthy Louisiana</td>
+      <td>Member Services: 888-342-6207; TTY: 855-526-3346</td>
+      <td>Includes ACA Medicaid expansion for adults.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Maine</td>
+      <td>MaineCare</td>
+      <td>General Helpline: 855-797-4357</td>
+      <td>Medicaid expansion covers low-income adults.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Maryland</td>
+      <td>Maryland Medicaid</td>
+      <td>Maryland Health Connection: 855-642-8572; Deaf/HoH: 877-623-7773</td>
+      <td>Expanded Medicaid with FPL-based thresholds.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Massachusetts</td>
+      <td>MassHealth</td>
+      <td>General Helpline: 800-841-2900; TTY: 711</td>
+      <td>Broad eligibility for children, adults, families.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Michigan</td>
+      <td>Michigan Medicaid</td>
+      <td>Member Services: 833-599-6444; TTY: 866-501-5656</td>
+      <td>Includes the Healthy Michigan Plan for adults.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Minnesota</td>
+      <td>MinnesotaCare</td>
+      <td>Member Services: 800-657-3672</td>
+      <td>Covers a wide range of low-income individuals and families.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Mississippi</td>
+      <td>Mississippi Medicaid</td>
+      <td>General Inquiries: 800-421-2408</td>
+      <td>Income-based thresholds for low-income groups.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Missouri</td>
+      <td>Missouri Medicaid</td>
+      <td>General Helpline: 573-751-3425</td>
+      <td>Expanded coverage for adults and families.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Montana</td>
+      <td>Montana Medicaid</td>
+      <td>Member Services: 800-362-8312</td>
+      <td>Medicaid expansion includes coverage for adults.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Nebraska</td>
+      <td>Nebraska Medicaid</td>
+      <td>Member Services: 855-632-7633</td>
+      <td>Expanded Medicaid covers low-income adults.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Nevada</td>
+      <td>Nevada Medicaid</td>
+      <td>Member Services: 877-638-3472</td>
+      <td>Income-based Medicaid coverage.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>New Hampshire</td>
+      <td>New Hampshire Medicaid</td>
+      <td>Helpline: 844-275-3447; TDD: 800-735-2964</td>
+      <td>Includes expanded coverage under ACA.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>New Jersey</td>
+      <td>New Jersey Medicaid</td>
+      <td>Helpline: 800-701-0710</td>
+      <td>Covers adults, children, families based on FPL.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>New Mexico</td>
+      <td>New Mexico Medicaid</td>
+      <td>General Helpline: 800-283-4465</td>
+      <td>State-specific income thresholds.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>New York</td>
+      <td>New York Medicaid</td>
+      <td>Helpline: 855-355-5777</td>
+      <td>Expanded coverage for low-income residents.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>North Carolina</td>
+      <td>North Carolina Medicaid</td>
+      <td>General Helpline: 888-245-0179</td>
+      <td>Income thresholds set by the state.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>North Dakota</td>
+      <td>North Dakota Medicaid</td>
+      <td>General Helpline: 800-755-2604</td>
+      <td>Children, families, pregnant women, certain adults under state thresholds.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Northern Mariana Islands</td>
+      <td>Medicaid Northern Mariana Islands</td>
+      <td>Medicaid Office: 670-664-4880</td>
+      <td>Determined by local Medicaid office.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Ohio</td>
+      <td>Ohio Medicaid</td>
+      <td>General Helpline: 800-324-8680</td>
+      <td>Expansion includes adults up to 138% FPL.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Oklahoma</td>
+      <td>Oklahoma Medicaid</td>
+      <td>General Helpline: 800-987-7767</td>
+      <td>Covers children, adults, pregnant women under state thresholds.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Oregon</td>
+      <td>Oregon Health Plan (OHP)</td>
+      <td>Member Services: 800-699-9075</td>
+      <td>Expanded Medicaid for adults and families.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Pennsylvania</td>
+      <td>Pennsylvania Medicaid</td>
+      <td>Helpline: 800-692-7462; TTY: 800-451-5886</td>
+      <td>Covers children, families, low-income adults.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Puerto Rico</td>
+      <td>Puerto Rico Medicaid</td>
+      <td>Member Services: 787-641-4224; TTY/TDD: 787-625-6955</td>
+      <td>Income-based thresholds determined locally.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Rhode Island</td>
+      <td>Rhode Island Medicaid</td>
+      <td>HealthSource RI: 855-840-4774</td>
+      <td>Expansion includes adults up to 138% FPL.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>South Carolina</td>
+      <td>South Carolina Medicaid</td>
+      <td>General Helpline: 888-549-0820</td>
+      <td>Income-based thresholds defined by South Carolina.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>South Dakota</td>
+      <td>South Dakota Medicaid</td>
+      <td>General Helpline: 800-597-1603</td>
+      <td>Coverage includes children, families, adults.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Tennessee</td>
+      <td>TennCare</td>
+      <td>General Helpline: 855-259-0701</td>
+      <td>State-specific Medicaid programs for families and adults.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Texas</td>
+      <td>Texas Medicaid</td>
+      <td>Member Helpline: 800-335-8957</td>
+      <td>Covers children, pregnant women, adults under state guidelines.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Utah</td>
+      <td>Utah Medicaid</td>
+      <td>General Helpline: 866-435-7414</td>
+      <td>Expanded coverage for low-income adults and families.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>U.S. Virgin Islands</td>
+      <td>Medicaid Virgin Islands</td>
+      <td>St. Thomas: 340-774-0930 ext. 4104; St. Croix: 340-772-7100</td>
+      <td>Determined locally.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Vermont</td>
+      <td>Vermont Medicaid</td>
+      <td>Member Helpline: 855-899-9600; TTY/TDD: 888-834-7898</td>
+      <td>Medicaid expansion for low-income adults and families.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Virginia</td>
+      <td>Virginia Medicaid</td>
+      <td>General Helpline: 833-522-5582</td>
+      <td>Covers children, adults, families up to 138% FPL.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Washington</td>
+      <td>Washington Apple Health (Medicaid)</td>
+      <td>Member Helpline: 800-562-3022</td>
+      <td>Expanded Medicaid for adults and families.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>West Virginia</td>
+      <td>West Virginia Medicaid</td>
+      <td>Member Helpline: 877-716-1212</td>
+      <td>State-set thresholds for Medicaid programs.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Wisconsin</td>
+      <td>BadgerCare Plus</td>
+      <td>Member Helpline: 800-362-3002</td>
+      <td>Medicaid covers children, families, low-income adults.</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Wyoming</td>
+      <td>Wyoming Medicaid</td>
+      <td>General Helpline: 855-294-2127</td>
+      <td>Covers low-income families, children, adults under state thresholds.</td>
+      <td>NaN</td>
+    </tr>
+  </tbody>
+</table>
+
+</body>
+</html>
